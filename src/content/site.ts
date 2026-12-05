@@ -11,6 +11,7 @@ export const PROFILE = {
   name: "Kakuri Janardhan Reddy",
   shortName: "janardhan",
   monogram: "KJR",
+  availability: "Open to opportunities",
   email: "kakurijanardhanreddy@gmail.com",
   phone: "+91 63036 42205",
   phoneLink: "+916303642205",
@@ -40,6 +41,7 @@ export const SOCIAL = {
 // ---------- 3. Hero Section ----------
 export const HERO = {
   nameLines: ["KAKURI JANARDHAN", "REDDY"],
+  description: "Passionate about technology and building innovative web applications.",
 
   line1: "Learning, building",
   line2: "and growing with",
