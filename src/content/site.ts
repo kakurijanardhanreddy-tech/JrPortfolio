@@ -35,7 +35,7 @@ export const SOCIAL = {
   // Add your GitHub profile URL here
   github: "",
 
-  resume: "/Kakuri_Janardhan_Reddy_Resume.pdf",
+  resume: "/kakurijanardhanreddy.pdf",
 };
 
 // ---------- 3. Hero Section ----------
